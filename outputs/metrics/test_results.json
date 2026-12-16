@@ -1,0 +1,149 @@
+{
+  "test_seeds": "20000..20499",
+  "n_test_episodes": 500,
+  "policies": {
+    "q_learning_deployed": {
+      "n_episodes": 500,
+      "success_rate": 1.0,
+      "mean_reward": -129.824,
+      "std_reward": 16.362916121523085,
+      "mean_length": 129.824,
+      "mean_length_successful": 129.824,
+      "min_length": 112.0,
+      "max_length": 161.0,
+      "mean_arrival_velocity": 0.031663621846586464,
+      "max_arrival_velocity": 0.03332061320543289
+    },
+    "pytorch_distilled_policy": {
+      "n_episodes": 500,
+      "success_rate": 1.0,
+      "mean_reward": -123.702,
+      "std_reward": 14.810172044915616,
+      "mean_length": 123.702,
+      "mean_length_successful": 123.702,
+      "min_length": 109.0,
+      "max_length": 156.0,
+      "mean_arrival_velocity": 0.03864088013395667,
+      "max_arrival_velocity": 0.040632136166095734
+    },
+    "random": {
+      "n_episodes": 500,
+      "success_rate": 0.0,
+      "mean_reward": -200.0,
+      "std_reward": 0.0,
+      "mean_length": 200.0,
+      "mean_length_successful": null,
+      "min_length": 200.0,
+      "max_length": 200.0
+    },
+    "always_right": {
+      "n_episodes": 500,
+      "success_rate": 0.0,
+      "mean_reward": -200.0,
+      "std_reward": 0.0,
+      "mean_length": 200.0,
+      "mean_length_successful": null,
+      "min_length": 200.0,
+      "max_length": 200.0
+    },
+    "energy_pump_heuristic": {
+      "n_episodes": 500,
+      "success_rate": 1.0,
+      "mean_reward": -119.432,
+      "std_reward": 3.620134804119868,
+      "mean_length": 119.432,
+      "mean_length_successful": 119.432,
+      "min_length": 113.0,
+      "max_length": 125.0,
+      "mean_arrival_velocity": 0.04524012960493565,
+      "max_arrival_velocity": 0.04995707422494888
+    }
+  },
+  "q_learning_per_seed": [
+    {
+      "n_episodes": 500,
+      "success_rate": 1.0,
+      "mean_reward": -128.82,
+      "std_reward": 7.754972598275252,
+      "mean_length": 128.82,
+      "mean_length_successful": 128.82,
+      "min_length": 115.0,
+      "max_length": 149.0,
+      "mean_arrival_velocity": 0.015675297690555454,
+      "max_arrival_velocity": 0.018520360812544823,
+      "training_seed": 0
+    },
+    {
+      "n_episodes": 500,
+      "success_rate": 1.0,
+      "mean_reward": -129.824,
+      "std_reward": 16.362916121523085,
+      "mean_length": 129.824,
+      "mean_length_successful": 129.824,
+      "min_length": 112.0,
+      "max_length": 161.0,
+      "mean_arrival_velocity": 0.031663621846586464,
+      "max_arrival_velocity": 0.03332061320543289,
+      "training_seed": 1
+    },
+    {
+      "n_episodes": 500,
+      "success_rate": 1.0,
+      "mean_reward": -134.722,
+      "std_reward": 14.155730853615436,
+      "mean_length": 134.722,
+      "mean_length_successful": 134.722,
+      "min_length": 118.0,
+      "max_length": 159.0,
+      "mean_arrival_velocity": 0.03236999596655369,
+      "max_arrival_velocity": 0.03578516095876694,
+      "training_seed": 2
+    },
+    {
+      "n_episodes": 500,
+      "success_rate": 1.0,
+      "mean_reward": -134.488,
+      "std_reward": 15.068571796955409,
+      "mean_length": 134.488,
+      "mean_length_successful": 134.488,
+      "min_length": 115.0,
+      "max_length": 158.0,
+      "mean_arrival_velocity": 0.024020317651331426,
+      "max_arrival_velocity": 0.026865698397159576,
+      "training_seed": 3
+    },
+    {
+      "n_episodes": 500,
+      "success_rate": 1.0,
+      "mean_reward": -141.734,
+      "std_reward": 6.69083283306346,
+      "mean_length": 141.734,
+      "mean_length_successful": 141.734,
+      "min_length": 117.0,
+      "max_length": 155.0,
+      "mean_arrival_velocity": 0.03666323599219322,
+      "max_arrival_velocity": 0.03792956843972206,
+      "training_seed": 4
+    }
+  ],
+  "q_learning_across_seeds": {
+    "success_rate": {
+      "mean": 1.0,
+      "std": 0.0
+    },
+    "mean_reward": {
+      "mean": -133.91760000000002,
+      "std": 4.578462868692944
+    },
+    "mean_length": {
+      "mean": 133.91760000000002,
+      "std": 4.578462868692944
+    }
+  },
+  "pytorch_action_agreement_on_test_states": 0.9005730835592802,
+  "inference_latency_microseconds": {
+    "q_table_lookup": 4.841160600005878,
+    "pytorch_torchscript_mlp": 24.222718999999415,
+    "note": "Python process, single CPU thread, batch size 1; hardware-dependent"
+  }
+}

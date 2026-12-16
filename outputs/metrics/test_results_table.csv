@@ -1,0 +1,7 @@
+policy,success_rate,mean_reward,std_reward,mean_length,n_episodes
+q_learning_deployed,1.0000,-129.82,16.36,129.82,500
+pytorch_distilled_policy,1.0000,-123.70,14.81,123.70,500
+random,0.0000,-200.00,0.00,200.00,500
+always_right,0.0000,-200.00,0.00,200.00,500
+energy_pump_heuristic,1.0000,-119.43,3.62,119.43,500
+q_learning_5_seeds_mean,1.0000,-133.92,4.58 (across seeds),133.92,500

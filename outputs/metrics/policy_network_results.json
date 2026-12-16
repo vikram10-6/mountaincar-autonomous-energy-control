@@ -1,0 +1,84 @@
+{
+  "purpose": "Supervised distillation of the deployed Q-table policy into a compact PyTorch MLP (not RL, not DQN)",
+  "architecture": "2 -> 32 -> 32 -> 3 (ReLU), inputs scaled to [-1, 1]",
+  "n_parameters": 1251,
+  "q_table_entries": 1200,
+  "dataset_states": 53110,
+  "train_states": 42624,
+  "holdout_states": 10486,
+  "training_history": [
+    {
+      "epoch": 1,
+      "loss": 0.8694294444075575,
+      "train_accuracy": 0.6785144805908203,
+      "holdout_accuracy": 0.6831966638565063
+    },
+    {
+      "epoch": 50,
+      "loss": 0.475787393323652,
+      "train_accuracy": 0.8047813177108765,
+      "holdout_accuracy": 0.7983024716377258
+    },
+    {
+      "epoch": 100,
+      "loss": 0.4145451747440361,
+      "train_accuracy": 0.8238316178321838,
+      "holdout_accuracy": 0.8185199499130249
+    },
+    {
+      "epoch": 150,
+      "loss": 0.3902134616990705,
+      "train_accuracy": 0.8430696129798889,
+      "holdout_accuracy": 0.8386420011520386
+    },
+    {
+      "epoch": 200,
+      "loss": 0.3694250956848935,
+      "train_accuracy": 0.8433277010917664,
+      "holdout_accuracy": 0.837211549282074
+    },
+    {
+      "epoch": 250,
+      "loss": 0.3496542222149021,
+      "train_accuracy": 0.8520317077636719,
+      "holdout_accuracy": 0.8459851145744324
+    },
+    {
+      "epoch": 300,
+      "loss": 0.3265701578007088,
+      "train_accuracy": 0.8699089884757996,
+      "holdout_accuracy": 0.862960159778595
+    },
+    {
+      "epoch": 350,
+      "loss": 0.31561220157611836,
+      "train_accuracy": 0.8773930072784424,
+      "holdout_accuracy": 0.8724966645240784
+    },
+    {
+      "epoch": 400,
+      "loss": 0.30241232618197306,
+      "train_accuracy": 0.881780207157135,
+      "holdout_accuracy": 0.8773602843284607
+    }
+  ],
+  "final_train_accuracy": 0.881780207157135,
+  "final_holdout_accuracy": 0.8773602843284607,
+  "validation_summary": {
+    "n_episodes": 100,
+    "success_rate": 1.0,
+    "mean_reward": -123.26,
+    "std_reward": 15.156266030919356,
+    "mean_length": 123.26,
+    "mean_length_successful": 123.26,
+    "min_length": 109.0,
+    "max_length": 156.0,
+    "mean_arrival_velocity": 0.03864401116967201,
+    "max_arrival_velocity": 0.04037873074412346
+  },
+  "torch_version": "2.15.0+cu132",
+  "artefacts": [
+    "outputs/models/policy_network_state_dict.pt",
+    "outputs/models/policy_network_torchscript.pt"
+  ]
+}

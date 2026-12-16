@@ -1,0 +1,3002 @@
+[
+  {
+    "seed": 20000,
+    "reward": -155.0,
+    "length": 155,
+    "success": 1
+  },
+  {
+    "seed": 20001,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20002,
+    "reward": -140.0,
+    "length": 140,
+    "success": 1
+  },
+  {
+    "seed": 20003,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20004,
+    "reward": -139.0,
+    "length": 139,
+    "success": 1
+  },
+  {
+    "seed": 20005,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20006,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20007,
+    "reward": -141.0,
+    "length": 141,
+    "success": 1
+  },
+  {
+    "seed": 20008,
+    "reward": -142.0,
+    "length": 142,
+    "success": 1
+  },
+  {
+    "seed": 20009,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20010,
+    "reward": -138.0,
+    "length": 138,
+    "success": 1
+  },
+  {
+    "seed": 20011,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20012,
+    "reward": -112.0,
+    "length": 112,
+    "success": 1
+  },
+  {
+    "seed": 20013,
+    "reward": -139.0,
+    "length": 139,
+    "success": 1
+  },
+  {
+    "seed": 20014,
+    "reward": -141.0,
+    "length": 141,
+    "success": 1
+  },
+  {
+    "seed": 20015,
+    "reward": -139.0,
+    "length": 139,
+    "success": 1
+  },
+  {
+    "seed": 20016,
+    "reward": -114.0,
+    "length": 114,
+    "success": 1
+  },
+  {
+    "seed": 20017,
+    "reward": -159.0,
+    "length": 159,
+    "success": 1
+  },
+  {
+    "seed": 20018,
+    "reward": -114.0,
+    "length": 114,
+    "success": 1
+  },
+  {
+    "seed": 20019,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20020,
+    "reward": -114.0,
+    "length": 114,
+    "success": 1
+  },
+  {
+    "seed": 20021,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20022,
+    "reward": -159.0,
+    "length": 159,
+    "success": 1
+  },
+  {
+    "seed": 20023,
+    "reward": -140.0,
+    "length": 140,
+    "success": 1
+  },
+  {
+    "seed": 20024,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20025,
+    "reward": -160.0,
+    "length": 160,
+    "success": 1
+  },
+  {
+    "seed": 20026,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20027,
+    "reward": -160.0,
+    "length": 160,
+    "success": 1
+  },
+  {
+    "seed": 20028,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20029,
+    "reward": -112.0,
+    "length": 112,
+    "success": 1
+  },
+  {
+    "seed": 20030,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20031,
+    "reward": -139.0,
+    "length": 139,
+    "success": 1
+  },
+  {
+    "seed": 20032,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20033,
+    "reward": -139.0,
+    "length": 139,
+    "success": 1
+  },
+  {
+    "seed": 20034,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20035,
+    "reward": -138.0,
+    "length": 138,
+    "success": 1
+  },
+  {
+    "seed": 20036,
+    "reward": -140.0,
+    "length": 140,
+    "success": 1
+  },
+  {
+    "seed": 20037,
+    "reward": -142.0,
+    "length": 142,
+    "success": 1
+  },
+  {
+    "seed": 20038,
+    "reward": -141.0,
+    "length": 141,
+    "success": 1
+  },
+  {
+    "seed": 20039,
+    "reward": -141.0,
+    "length": 141,
+    "success": 1
+  },
+  {
+    "seed": 20040,
+    "reward": -140.0,
+    "length": 140,
+    "success": 1
+  },
+  {
+    "seed": 20041,
+    "reward": -142.0,
+    "length": 142,
+    "success": 1
+  },
+  {
+    "seed": 20042,
+    "reward": -139.0,
+    "length": 139,
+    "success": 1
+  },
+  {
+    "seed": 20043,
+    "reward": -150.0,
+    "length": 150,
+    "success": 1
+  },
+  {
+    "seed": 20044,
+    "reward": -150.0,
+    "length": 150,
+    "success": 1
+  },
+  {
+    "seed": 20045,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20046,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20047,
+    "reward": -114.0,
+    "length": 114,
+    "success": 1
+  },
+  {
+    "seed": 20048,
+    "reward": -114.0,
+    "length": 114,
+    "success": 1
+  },
+  {
+    "seed": 20049,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20050,
+    "reward": -139.0,
+    "length": 139,
+    "success": 1
+  },
+  {
+    "seed": 20051,
+    "reward": -114.0,
+    "length": 114,
+    "success": 1
+  },
+  {
+    "seed": 20052,
+    "reward": -141.0,
+    "length": 141,
+    "success": 1
+  },
+  {
+    "seed": 20053,
+    "reward": -141.0,
+    "length": 141,
+    "success": 1
+  },
+  {
+    "seed": 20054,
+    "reward": -141.0,
+    "length": 141,
+    "success": 1
+  },
+  {
+    "seed": 20055,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20056,
+    "reward": -114.0,
+    "length": 114,
+    "success": 1
+  },
+  {
+    "seed": 20057,
+    "reward": -142.0,
+    "length": 142,
+    "success": 1
+  },
+  {
+    "seed": 20058,
+    "reward": -160.0,
+    "length": 160,
+    "success": 1
+  },
+  {
+    "seed": 20059,
+    "reward": -112.0,
+    "length": 112,
+    "success": 1
+  },
+  {
+    "seed": 20060,
+    "reward": -139.0,
+    "length": 139,
+    "success": 1
+  },
+  {
+    "seed": 20061,
+    "reward": -155.0,
+    "length": 155,
+    "success": 1
+  },
+  {
+    "seed": 20062,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20063,
+    "reward": -141.0,
+    "length": 141,
+    "success": 1
+  },
+  {
+    "seed": 20064,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20065,
+    "reward": -139.0,
+    "length": 139,
+    "success": 1
+  },
+  {
+    "seed": 20066,
+    "reward": -141.0,
+    "length": 141,
+    "success": 1
+  },
+  {
+    "seed": 20067,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20068,
+    "reward": -114.0,
+    "length": 114,
+    "success": 1
+  },
+  {
+    "seed": 20069,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20070,
+    "reward": -142.0,
+    "length": 142,
+    "success": 1
+  },
+  {
+    "seed": 20071,
+    "reward": -141.0,
+    "length": 141,
+    "success": 1
+  },
+  {
+    "seed": 20072,
+    "reward": -141.0,
+    "length": 141,
+    "success": 1
+  },
+  {
+    "seed": 20073,
+    "reward": -112.0,
+    "length": 112,
+    "success": 1
+  },
+  {
+    "seed": 20074,
+    "reward": -114.0,
+    "length": 114,
+    "success": 1
+  },
+  {
+    "seed": 20075,
+    "reward": -155.0,
+    "length": 155,
+    "success": 1
+  },
+  {
+    "seed": 20076,
+    "reward": -141.0,
+    "length": 141,
+    "success": 1
+  },
+  {
+    "seed": 20077,
+    "reward": -159.0,
+    "length": 159,
+    "success": 1
+  },
+  {
+    "seed": 20078,
+    "reward": -143.0,
+    "length": 143,
+    "success": 1
+  },
+  {
+    "seed": 20079,
+    "reward": -142.0,
+    "length": 142,
+    "success": 1
+  },
+  {
+    "seed": 20080,
+    "reward": -142.0,
+    "length": 142,
+    "success": 1
+  },
+  {
+    "seed": 20081,
+    "reward": -140.0,
+    "length": 140,
+    "success": 1
+  },
+  {
+    "seed": 20082,
+    "reward": -140.0,
+    "length": 140,
+    "success": 1
+  },
+  {
+    "seed": 20083,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20084,
+    "reward": -141.0,
+    "length": 141,
+    "success": 1
+  },
+  {
+    "seed": 20085,
+    "reward": -112.0,
+    "length": 112,
+    "success": 1
+  },
+  {
+    "seed": 20086,
+    "reward": -138.0,
+    "length": 138,
+    "success": 1
+  },
+  {
+    "seed": 20087,
+    "reward": -139.0,
+    "length": 139,
+    "success": 1
+  },
+  {
+    "seed": 20088,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20089,
+    "reward": -140.0,
+    "length": 140,
+    "success": 1
+  },
+  {
+    "seed": 20090,
+    "reward": -112.0,
+    "length": 112,
+    "success": 1
+  },
+  {
+    "seed": 20091,
+    "reward": -114.0,
+    "length": 114,
+    "success": 1
+  },
+  {
+    "seed": 20092,
+    "reward": -139.0,
+    "length": 139,
+    "success": 1
+  },
+  {
+    "seed": 20093,
+    "reward": -112.0,
+    "length": 112,
+    "success": 1
+  },
+  {
+    "seed": 20094,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20095,
+    "reward": -140.0,
+    "length": 140,
+    "success": 1
+  },
+  {
+    "seed": 20096,
+    "reward": -114.0,
+    "length": 114,
+    "success": 1
+  },
+  {
+    "seed": 20097,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20098,
+    "reward": -140.0,
+    "length": 140,
+    "success": 1
+  },
+  {
+    "seed": 20099,
+    "reward": -114.0,
+    "length": 114,
+    "success": 1
+  },
+  {
+    "seed": 20100,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20101,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20102,
+    "reward": -142.0,
+    "length": 142,
+    "success": 1
+  },
+  {
+    "seed": 20103,
+    "reward": -114.0,
+    "length": 114,
+    "success": 1
+  },
+  {
+    "seed": 20104,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20105,
+    "reward": -139.0,
+    "length": 139,
+    "success": 1
+  },
+  {
+    "seed": 20106,
+    "reward": -157.0,
+    "length": 157,
+    "success": 1
+  },
+  {
+    "seed": 20107,
+    "reward": -114.0,
+    "length": 114,
+    "success": 1
+  },
+  {
+    "seed": 20108,
+    "reward": -140.0,
+    "length": 140,
+    "success": 1
+  },
+  {
+    "seed": 20109,
+    "reward": -155.0,
+    "length": 155,
+    "success": 1
+  },
+  {
+    "seed": 20110,
+    "reward": -140.0,
+    "length": 140,
+    "success": 1
+  },
+  {
+    "seed": 20111,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20112,
+    "reward": -141.0,
+    "length": 141,
+    "success": 1
+  },
+  {
+    "seed": 20113,
+    "reward": -139.0,
+    "length": 139,
+    "success": 1
+  },
+  {
+    "seed": 20114,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20115,
+    "reward": -141.0,
+    "length": 141,
+    "success": 1
+  },
+  {
+    "seed": 20116,
+    "reward": -139.0,
+    "length": 139,
+    "success": 1
+  },
+  {
+    "seed": 20117,
+    "reward": -138.0,
+    "length": 138,
+    "success": 1
+  },
+  {
+    "seed": 20118,
+    "reward": -141.0,
+    "length": 141,
+    "success": 1
+  },
+  {
+    "seed": 20119,
+    "reward": -150.0,
+    "length": 150,
+    "success": 1
+  },
+  {
+    "seed": 20120,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20121,
+    "reward": -155.0,
+    "length": 155,
+    "success": 1
+  },
+  {
+    "seed": 20122,
+    "reward": -138.0,
+    "length": 138,
+    "success": 1
+  },
+  {
+    "seed": 20123,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20124,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20125,
+    "reward": -140.0,
+    "length": 140,
+    "success": 1
+  },
+  {
+    "seed": 20126,
+    "reward": -155.0,
+    "length": 155,
+    "success": 1
+  },
+  {
+    "seed": 20127,
+    "reward": -141.0,
+    "length": 141,
+    "success": 1
+  },
+  {
+    "seed": 20128,
+    "reward": -114.0,
+    "length": 114,
+    "success": 1
+  },
+  {
+    "seed": 20129,
+    "reward": -155.0,
+    "length": 155,
+    "success": 1
+  },
+  {
+    "seed": 20130,
+    "reward": -140.0,
+    "length": 140,
+    "success": 1
+  },
+  {
+    "seed": 20131,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20132,
+    "reward": -160.0,
+    "length": 160,
+    "success": 1
+  },
+  {
+    "seed": 20133,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20134,
+    "reward": -142.0,
+    "length": 142,
+    "success": 1
+  },
+  {
+    "seed": 20135,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20136,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20137,
+    "reward": -139.0,
+    "length": 139,
+    "success": 1
+  },
+  {
+    "seed": 20138,
+    "reward": -139.0,
+    "length": 139,
+    "success": 1
+  },
+  {
+    "seed": 20139,
+    "reward": -142.0,
+    "length": 142,
+    "success": 1
+  },
+  {
+    "seed": 20140,
+    "reward": -142.0,
+    "length": 142,
+    "success": 1
+  },
+  {
+    "seed": 20141,
+    "reward": -141.0,
+    "length": 141,
+    "success": 1
+  },
+  {
+    "seed": 20142,
+    "reward": -147.0,
+    "length": 147,
+    "success": 1
+  },
+  {
+    "seed": 20143,
+    "reward": -141.0,
+    "length": 141,
+    "success": 1
+  },
+  {
+    "seed": 20144,
+    "reward": -159.0,
+    "length": 159,
+    "success": 1
+  },
+  {
+    "seed": 20145,
+    "reward": -155.0,
+    "length": 155,
+    "success": 1
+  },
+  {
+    "seed": 20146,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20147,
+    "reward": -155.0,
+    "length": 155,
+    "success": 1
+  },
+  {
+    "seed": 20148,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20149,
+    "reward": -146.0,
+    "length": 146,
+    "success": 1
+  },
+  {
+    "seed": 20150,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20151,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20152,
+    "reward": -141.0,
+    "length": 141,
+    "success": 1
+  },
+  {
+    "seed": 20153,
+    "reward": -141.0,
+    "length": 141,
+    "success": 1
+  },
+  {
+    "seed": 20154,
+    "reward": -141.0,
+    "length": 141,
+    "success": 1
+  },
+  {
+    "seed": 20155,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20156,
+    "reward": -140.0,
+    "length": 140,
+    "success": 1
+  },
+  {
+    "seed": 20157,
+    "reward": -150.0,
+    "length": 150,
+    "success": 1
+  },
+  {
+    "seed": 20158,
+    "reward": -142.0,
+    "length": 142,
+    "success": 1
+  },
+  {
+    "seed": 20159,
+    "reward": -139.0,
+    "length": 139,
+    "success": 1
+  },
+  {
+    "seed": 20160,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20161,
+    "reward": -139.0,
+    "length": 139,
+    "success": 1
+  },
+  {
+    "seed": 20162,
+    "reward": -141.0,
+    "length": 141,
+    "success": 1
+  },
+  {
+    "seed": 20163,
+    "reward": -112.0,
+    "length": 112,
+    "success": 1
+  },
+  {
+    "seed": 20164,
+    "reward": -114.0,
+    "length": 114,
+    "success": 1
+  },
+  {
+    "seed": 20165,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20166,
+    "reward": -112.0,
+    "length": 112,
+    "success": 1
+  },
+  {
+    "seed": 20167,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20168,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20169,
+    "reward": -155.0,
+    "length": 155,
+    "success": 1
+  },
+  {
+    "seed": 20170,
+    "reward": -114.0,
+    "length": 114,
+    "success": 1
+  },
+  {
+    "seed": 20171,
+    "reward": -142.0,
+    "length": 142,
+    "success": 1
+  },
+  {
+    "seed": 20172,
+    "reward": -140.0,
+    "length": 140,
+    "success": 1
+  },
+  {
+    "seed": 20173,
+    "reward": -139.0,
+    "length": 139,
+    "success": 1
+  },
+  {
+    "seed": 20174,
+    "reward": -142.0,
+    "length": 142,
+    "success": 1
+  },
+  {
+    "seed": 20175,
+    "reward": -140.0,
+    "length": 140,
+    "success": 1
+  },
+  {
+    "seed": 20176,
+    "reward": -159.0,
+    "length": 159,
+    "success": 1
+  },
+  {
+    "seed": 20177,
+    "reward": -140.0,
+    "length": 140,
+    "success": 1
+  },
+  {
+    "seed": 20178,
+    "reward": -159.0,
+    "length": 159,
+    "success": 1
+  },
+  {
+    "seed": 20179,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20180,
+    "reward": -112.0,
+    "length": 112,
+    "success": 1
+  },
+  {
+    "seed": 20181,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20182,
+    "reward": -114.0,
+    "length": 114,
+    "success": 1
+  },
+  {
+    "seed": 20183,
+    "reward": -140.0,
+    "length": 140,
+    "success": 1
+  },
+  {
+    "seed": 20184,
+    "reward": -112.0,
+    "length": 112,
+    "success": 1
+  },
+  {
+    "seed": 20185,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20186,
+    "reward": -114.0,
+    "length": 114,
+    "success": 1
+  },
+  {
+    "seed": 20187,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20188,
+    "reward": -141.0,
+    "length": 141,
+    "success": 1
+  },
+  {
+    "seed": 20189,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20190,
+    "reward": -139.0,
+    "length": 139,
+    "success": 1
+  },
+  {
+    "seed": 20191,
+    "reward": -141.0,
+    "length": 141,
+    "success": 1
+  },
+  {
+    "seed": 20192,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20193,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20194,
+    "reward": -141.0,
+    "length": 141,
+    "success": 1
+  },
+  {
+    "seed": 20195,
+    "reward": -114.0,
+    "length": 114,
+    "success": 1
+  },
+  {
+    "seed": 20196,
+    "reward": -139.0,
+    "length": 139,
+    "success": 1
+  },
+  {
+    "seed": 20197,
+    "reward": -161.0,
+    "length": 161,
+    "success": 1
+  },
+  {
+    "seed": 20198,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20199,
+    "reward": -114.0,
+    "length": 114,
+    "success": 1
+  },
+  {
+    "seed": 20200,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20201,
+    "reward": -147.0,
+    "length": 147,
+    "success": 1
+  },
+  {
+    "seed": 20202,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20203,
+    "reward": -139.0,
+    "length": 139,
+    "success": 1
+  },
+  {
+    "seed": 20204,
+    "reward": -141.0,
+    "length": 141,
+    "success": 1
+  },
+  {
+    "seed": 20205,
+    "reward": -139.0,
+    "length": 139,
+    "success": 1
+  },
+  {
+    "seed": 20206,
+    "reward": -139.0,
+    "length": 139,
+    "success": 1
+  },
+  {
+    "seed": 20207,
+    "reward": -142.0,
+    "length": 142,
+    "success": 1
+  },
+  {
+    "seed": 20208,
+    "reward": -141.0,
+    "length": 141,
+    "success": 1
+  },
+  {
+    "seed": 20209,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20210,
+    "reward": -114.0,
+    "length": 114,
+    "success": 1
+  },
+  {
+    "seed": 20211,
+    "reward": -152.0,
+    "length": 152,
+    "success": 1
+  },
+  {
+    "seed": 20212,
+    "reward": -141.0,
+    "length": 141,
+    "success": 1
+  },
+  {
+    "seed": 20213,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20214,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20215,
+    "reward": -112.0,
+    "length": 112,
+    "success": 1
+  },
+  {
+    "seed": 20216,
+    "reward": -112.0,
+    "length": 112,
+    "success": 1
+  },
+  {
+    "seed": 20217,
+    "reward": -112.0,
+    "length": 112,
+    "success": 1
+  },
+  {
+    "seed": 20218,
+    "reward": -114.0,
+    "length": 114,
+    "success": 1
+  },
+  {
+    "seed": 20219,
+    "reward": -139.0,
+    "length": 139,
+    "success": 1
+  },
+  {
+    "seed": 20220,
+    "reward": -112.0,
+    "length": 112,
+    "success": 1
+  },
+  {
+    "seed": 20221,
+    "reward": -139.0,
+    "length": 139,
+    "success": 1
+  },
+  {
+    "seed": 20222,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20223,
+    "reward": -140.0,
+    "length": 140,
+    "success": 1
+  },
+  {
+    "seed": 20224,
+    "reward": -114.0,
+    "length": 114,
+    "success": 1
+  },
+  {
+    "seed": 20225,
+    "reward": -140.0,
+    "length": 140,
+    "success": 1
+  },
+  {
+    "seed": 20226,
+    "reward": -158.0,
+    "length": 158,
+    "success": 1
+  },
+  {
+    "seed": 20227,
+    "reward": -139.0,
+    "length": 139,
+    "success": 1
+  },
+  {
+    "seed": 20228,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20229,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20230,
+    "reward": -155.0,
+    "length": 155,
+    "success": 1
+  },
+  {
+    "seed": 20231,
+    "reward": -139.0,
+    "length": 139,
+    "success": 1
+  },
+  {
+    "seed": 20232,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20233,
+    "reward": -142.0,
+    "length": 142,
+    "success": 1
+  },
+  {
+    "seed": 20234,
+    "reward": -112.0,
+    "length": 112,
+    "success": 1
+  },
+  {
+    "seed": 20235,
+    "reward": -112.0,
+    "length": 112,
+    "success": 1
+  },
+  {
+    "seed": 20236,
+    "reward": -141.0,
+    "length": 141,
+    "success": 1
+  },
+  {
+    "seed": 20237,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20238,
+    "reward": -142.0,
+    "length": 142,
+    "success": 1
+  },
+  {
+    "seed": 20239,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20240,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20241,
+    "reward": -152.0,
+    "length": 152,
+    "success": 1
+  },
+  {
+    "seed": 20242,
+    "reward": -139.0,
+    "length": 139,
+    "success": 1
+  },
+  {
+    "seed": 20243,
+    "reward": -112.0,
+    "length": 112,
+    "success": 1
+  },
+  {
+    "seed": 20244,
+    "reward": -140.0,
+    "length": 140,
+    "success": 1
+  },
+  {
+    "seed": 20245,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20246,
+    "reward": -141.0,
+    "length": 141,
+    "success": 1
+  },
+  {
+    "seed": 20247,
+    "reward": -155.0,
+    "length": 155,
+    "success": 1
+  },
+  {
+    "seed": 20248,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20249,
+    "reward": -141.0,
+    "length": 141,
+    "success": 1
+  },
+  {
+    "seed": 20250,
+    "reward": -141.0,
+    "length": 141,
+    "success": 1
+  },
+  {
+    "seed": 20251,
+    "reward": -140.0,
+    "length": 140,
+    "success": 1
+  },
+  {
+    "seed": 20252,
+    "reward": -142.0,
+    "length": 142,
+    "success": 1
+  },
+  {
+    "seed": 20253,
+    "reward": -112.0,
+    "length": 112,
+    "success": 1
+  },
+  {
+    "seed": 20254,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20255,
+    "reward": -114.0,
+    "length": 114,
+    "success": 1
+  },
+  {
+    "seed": 20256,
+    "reward": -114.0,
+    "length": 114,
+    "success": 1
+  },
+  {
+    "seed": 20257,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20258,
+    "reward": -140.0,
+    "length": 140,
+    "success": 1
+  },
+  {
+    "seed": 20259,
+    "reward": -114.0,
+    "length": 114,
+    "success": 1
+  },
+  {
+    "seed": 20260,
+    "reward": -112.0,
+    "length": 112,
+    "success": 1
+  },
+  {
+    "seed": 20261,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20262,
+    "reward": -139.0,
+    "length": 139,
+    "success": 1
+  },
+  {
+    "seed": 20263,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20264,
+    "reward": -142.0,
+    "length": 142,
+    "success": 1
+  },
+  {
+    "seed": 20265,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20266,
+    "reward": -140.0,
+    "length": 140,
+    "success": 1
+  },
+  {
+    "seed": 20267,
+    "reward": -114.0,
+    "length": 114,
+    "success": 1
+  },
+  {
+    "seed": 20268,
+    "reward": -140.0,
+    "length": 140,
+    "success": 1
+  },
+  {
+    "seed": 20269,
+    "reward": -141.0,
+    "length": 141,
+    "success": 1
+  },
+  {
+    "seed": 20270,
+    "reward": -112.0,
+    "length": 112,
+    "success": 1
+  },
+  {
+    "seed": 20271,
+    "reward": -112.0,
+    "length": 112,
+    "success": 1
+  },
+  {
+    "seed": 20272,
+    "reward": -139.0,
+    "length": 139,
+    "success": 1
+  },
+  {
+    "seed": 20273,
+    "reward": -114.0,
+    "length": 114,
+    "success": 1
+  },
+  {
+    "seed": 20274,
+    "reward": -141.0,
+    "length": 141,
+    "success": 1
+  },
+  {
+    "seed": 20275,
+    "reward": -142.0,
+    "length": 142,
+    "success": 1
+  },
+  {
+    "seed": 20276,
+    "reward": -141.0,
+    "length": 141,
+    "success": 1
+  },
+  {
+    "seed": 20277,
+    "reward": -114.0,
+    "length": 114,
+    "success": 1
+  },
+  {
+    "seed": 20278,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20279,
+    "reward": -159.0,
+    "length": 159,
+    "success": 1
+  },
+  {
+    "seed": 20280,
+    "reward": -140.0,
+    "length": 140,
+    "success": 1
+  },
+  {
+    "seed": 20281,
+    "reward": -159.0,
+    "length": 159,
+    "success": 1
+  },
+  {
+    "seed": 20282,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20283,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20284,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20285,
+    "reward": -112.0,
+    "length": 112,
+    "success": 1
+  },
+  {
+    "seed": 20286,
+    "reward": -141.0,
+    "length": 141,
+    "success": 1
+  },
+  {
+    "seed": 20287,
+    "reward": -140.0,
+    "length": 140,
+    "success": 1
+  },
+  {
+    "seed": 20288,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20289,
+    "reward": -138.0,
+    "length": 138,
+    "success": 1
+  },
+  {
+    "seed": 20290,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20291,
+    "reward": -142.0,
+    "length": 142,
+    "success": 1
+  },
+  {
+    "seed": 20292,
+    "reward": -142.0,
+    "length": 142,
+    "success": 1
+  },
+  {
+    "seed": 20293,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20294,
+    "reward": -112.0,
+    "length": 112,
+    "success": 1
+  },
+  {
+    "seed": 20295,
+    "reward": -142.0,
+    "length": 142,
+    "success": 1
+  },
+  {
+    "seed": 20296,
+    "reward": -141.0,
+    "length": 141,
+    "success": 1
+  },
+  {
+    "seed": 20297,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20298,
+    "reward": -140.0,
+    "length": 140,
+    "success": 1
+  },
+  {
+    "seed": 20299,
+    "reward": -114.0,
+    "length": 114,
+    "success": 1
+  },
+  {
+    "seed": 20300,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20301,
+    "reward": -139.0,
+    "length": 139,
+    "success": 1
+  },
+  {
+    "seed": 20302,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20303,
+    "reward": -155.0,
+    "length": 155,
+    "success": 1
+  },
+  {
+    "seed": 20304,
+    "reward": -114.0,
+    "length": 114,
+    "success": 1
+  },
+  {
+    "seed": 20305,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20306,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20307,
+    "reward": -139.0,
+    "length": 139,
+    "success": 1
+  },
+  {
+    "seed": 20308,
+    "reward": -143.0,
+    "length": 143,
+    "success": 1
+  },
+  {
+    "seed": 20309,
+    "reward": -114.0,
+    "length": 114,
+    "success": 1
+  },
+  {
+    "seed": 20310,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20311,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20312,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20313,
+    "reward": -141.0,
+    "length": 141,
+    "success": 1
+  },
+  {
+    "seed": 20314,
+    "reward": -160.0,
+    "length": 160,
+    "success": 1
+  },
+  {
+    "seed": 20315,
+    "reward": -140.0,
+    "length": 140,
+    "success": 1
+  },
+  {
+    "seed": 20316,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20317,
+    "reward": -151.0,
+    "length": 151,
+    "success": 1
+  },
+  {
+    "seed": 20318,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20319,
+    "reward": -155.0,
+    "length": 155,
+    "success": 1
+  },
+  {
+    "seed": 20320,
+    "reward": -142.0,
+    "length": 142,
+    "success": 1
+  },
+  {
+    "seed": 20321,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20322,
+    "reward": -139.0,
+    "length": 139,
+    "success": 1
+  },
+  {
+    "seed": 20323,
+    "reward": -140.0,
+    "length": 140,
+    "success": 1
+  },
+  {
+    "seed": 20324,
+    "reward": -114.0,
+    "length": 114,
+    "success": 1
+  },
+  {
+    "seed": 20325,
+    "reward": -155.0,
+    "length": 155,
+    "success": 1
+  },
+  {
+    "seed": 20326,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20327,
+    "reward": -141.0,
+    "length": 141,
+    "success": 1
+  },
+  {
+    "seed": 20328,
+    "reward": -114.0,
+    "length": 114,
+    "success": 1
+  },
+  {
+    "seed": 20329,
+    "reward": -114.0,
+    "length": 114,
+    "success": 1
+  },
+  {
+    "seed": 20330,
+    "reward": -112.0,
+    "length": 112,
+    "success": 1
+  },
+  {
+    "seed": 20331,
+    "reward": -159.0,
+    "length": 159,
+    "success": 1
+  },
+  {
+    "seed": 20332,
+    "reward": -160.0,
+    "length": 160,
+    "success": 1
+  },
+  {
+    "seed": 20333,
+    "reward": -139.0,
+    "length": 139,
+    "success": 1
+  },
+  {
+    "seed": 20334,
+    "reward": -159.0,
+    "length": 159,
+    "success": 1
+  },
+  {
+    "seed": 20335,
+    "reward": -114.0,
+    "length": 114,
+    "success": 1
+  },
+  {
+    "seed": 20336,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20337,
+    "reward": -140.0,
+    "length": 140,
+    "success": 1
+  },
+  {
+    "seed": 20338,
+    "reward": -147.0,
+    "length": 147,
+    "success": 1
+  },
+  {
+    "seed": 20339,
+    "reward": -139.0,
+    "length": 139,
+    "success": 1
+  },
+  {
+    "seed": 20340,
+    "reward": -112.0,
+    "length": 112,
+    "success": 1
+  },
+  {
+    "seed": 20341,
+    "reward": -153.0,
+    "length": 153,
+    "success": 1
+  },
+  {
+    "seed": 20342,
+    "reward": -141.0,
+    "length": 141,
+    "success": 1
+  },
+  {
+    "seed": 20343,
+    "reward": -139.0,
+    "length": 139,
+    "success": 1
+  },
+  {
+    "seed": 20344,
+    "reward": -158.0,
+    "length": 158,
+    "success": 1
+  },
+  {
+    "seed": 20345,
+    "reward": -138.0,
+    "length": 138,
+    "success": 1
+  },
+  {
+    "seed": 20346,
+    "reward": -160.0,
+    "length": 160,
+    "success": 1
+  },
+  {
+    "seed": 20347,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20348,
+    "reward": -150.0,
+    "length": 150,
+    "success": 1
+  },
+  {
+    "seed": 20349,
+    "reward": -139.0,
+    "length": 139,
+    "success": 1
+  },
+  {
+    "seed": 20350,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20351,
+    "reward": -112.0,
+    "length": 112,
+    "success": 1
+  },
+  {
+    "seed": 20352,
+    "reward": -141.0,
+    "length": 141,
+    "success": 1
+  },
+  {
+    "seed": 20353,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20354,
+    "reward": -144.0,
+    "length": 144,
+    "success": 1
+  },
+  {
+    "seed": 20355,
+    "reward": -159.0,
+    "length": 159,
+    "success": 1
+  },
+  {
+    "seed": 20356,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20357,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20358,
+    "reward": -142.0,
+    "length": 142,
+    "success": 1
+  },
+  {
+    "seed": 20359,
+    "reward": -114.0,
+    "length": 114,
+    "success": 1
+  },
+  {
+    "seed": 20360,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20361,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20362,
+    "reward": -112.0,
+    "length": 112,
+    "success": 1
+  },
+  {
+    "seed": 20363,
+    "reward": -114.0,
+    "length": 114,
+    "success": 1
+  },
+  {
+    "seed": 20364,
+    "reward": -139.0,
+    "length": 139,
+    "success": 1
+  },
+  {
+    "seed": 20365,
+    "reward": -112.0,
+    "length": 112,
+    "success": 1
+  },
+  {
+    "seed": 20366,
+    "reward": -114.0,
+    "length": 114,
+    "success": 1
+  },
+  {
+    "seed": 20367,
+    "reward": -114.0,
+    "length": 114,
+    "success": 1
+  },
+  {
+    "seed": 20368,
+    "reward": -139.0,
+    "length": 139,
+    "success": 1
+  },
+  {
+    "seed": 20369,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20370,
+    "reward": -114.0,
+    "length": 114,
+    "success": 1
+  },
+  {
+    "seed": 20371,
+    "reward": -138.0,
+    "length": 138,
+    "success": 1
+  },
+  {
+    "seed": 20372,
+    "reward": -142.0,
+    "length": 142,
+    "success": 1
+  },
+  {
+    "seed": 20373,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20374,
+    "reward": -142.0,
+    "length": 142,
+    "success": 1
+  },
+  {
+    "seed": 20375,
+    "reward": -114.0,
+    "length": 114,
+    "success": 1
+  },
+  {
+    "seed": 20376,
+    "reward": -114.0,
+    "length": 114,
+    "success": 1
+  },
+  {
+    "seed": 20377,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20378,
+    "reward": -140.0,
+    "length": 140,
+    "success": 1
+  },
+  {
+    "seed": 20379,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20380,
+    "reward": -155.0,
+    "length": 155,
+    "success": 1
+  },
+  {
+    "seed": 20381,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20382,
+    "reward": -112.0,
+    "length": 112,
+    "success": 1
+  },
+  {
+    "seed": 20383,
+    "reward": -158.0,
+    "length": 158,
+    "success": 1
+  },
+  {
+    "seed": 20384,
+    "reward": -112.0,
+    "length": 112,
+    "success": 1
+  },
+  {
+    "seed": 20385,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20386,
+    "reward": -142.0,
+    "length": 142,
+    "success": 1
+  },
+  {
+    "seed": 20387,
+    "reward": -139.0,
+    "length": 139,
+    "success": 1
+  },
+  {
+    "seed": 20388,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20389,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20390,
+    "reward": -159.0,
+    "length": 159,
+    "success": 1
+  },
+  {
+    "seed": 20391,
+    "reward": -138.0,
+    "length": 138,
+    "success": 1
+  },
+  {
+    "seed": 20392,
+    "reward": -141.0,
+    "length": 141,
+    "success": 1
+  },
+  {
+    "seed": 20393,
+    "reward": -139.0,
+    "length": 139,
+    "success": 1
+  },
+  {
+    "seed": 20394,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20395,
+    "reward": -114.0,
+    "length": 114,
+    "success": 1
+  },
+  {
+    "seed": 20396,
+    "reward": -155.0,
+    "length": 155,
+    "success": 1
+  },
+  {
+    "seed": 20397,
+    "reward": -142.0,
+    "length": 142,
+    "success": 1
+  },
+  {
+    "seed": 20398,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20399,
+    "reward": -141.0,
+    "length": 141,
+    "success": 1
+  },
+  {
+    "seed": 20400,
+    "reward": -152.0,
+    "length": 152,
+    "success": 1
+  },
+  {
+    "seed": 20401,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20402,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20403,
+    "reward": -139.0,
+    "length": 139,
+    "success": 1
+  },
+  {
+    "seed": 20404,
+    "reward": -141.0,
+    "length": 141,
+    "success": 1
+  },
+  {
+    "seed": 20405,
+    "reward": -140.0,
+    "length": 140,
+    "success": 1
+  },
+  {
+    "seed": 20406,
+    "reward": -142.0,
+    "length": 142,
+    "success": 1
+  },
+  {
+    "seed": 20407,
+    "reward": -141.0,
+    "length": 141,
+    "success": 1
+  },
+  {
+    "seed": 20408,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20409,
+    "reward": -112.0,
+    "length": 112,
+    "success": 1
+  },
+  {
+    "seed": 20410,
+    "reward": -140.0,
+    "length": 140,
+    "success": 1
+  },
+  {
+    "seed": 20411,
+    "reward": -161.0,
+    "length": 161,
+    "success": 1
+  },
+  {
+    "seed": 20412,
+    "reward": -112.0,
+    "length": 112,
+    "success": 1
+  },
+  {
+    "seed": 20413,
+    "reward": -139.0,
+    "length": 139,
+    "success": 1
+  },
+  {
+    "seed": 20414,
+    "reward": -138.0,
+    "length": 138,
+    "success": 1
+  },
+  {
+    "seed": 20415,
+    "reward": -141.0,
+    "length": 141,
+    "success": 1
+  },
+  {
+    "seed": 20416,
+    "reward": -153.0,
+    "length": 153,
+    "success": 1
+  },
+  {
+    "seed": 20417,
+    "reward": -114.0,
+    "length": 114,
+    "success": 1
+  },
+  {
+    "seed": 20418,
+    "reward": -141.0,
+    "length": 141,
+    "success": 1
+  },
+  {
+    "seed": 20419,
+    "reward": -139.0,
+    "length": 139,
+    "success": 1
+  },
+  {
+    "seed": 20420,
+    "reward": -140.0,
+    "length": 140,
+    "success": 1
+  },
+  {
+    "seed": 20421,
+    "reward": -142.0,
+    "length": 142,
+    "success": 1
+  },
+  {
+    "seed": 20422,
+    "reward": -138.0,
+    "length": 138,
+    "success": 1
+  },
+  {
+    "seed": 20423,
+    "reward": -114.0,
+    "length": 114,
+    "success": 1
+  },
+  {
+    "seed": 20424,
+    "reward": -139.0,
+    "length": 139,
+    "success": 1
+  },
+  {
+    "seed": 20425,
+    "reward": -160.0,
+    "length": 160,
+    "success": 1
+  },
+  {
+    "seed": 20426,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20427,
+    "reward": -114.0,
+    "length": 114,
+    "success": 1
+  },
+  {
+    "seed": 20428,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20429,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20430,
+    "reward": -142.0,
+    "length": 142,
+    "success": 1
+  },
+  {
+    "seed": 20431,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20432,
+    "reward": -141.0,
+    "length": 141,
+    "success": 1
+  },
+  {
+    "seed": 20433,
+    "reward": -112.0,
+    "length": 112,
+    "success": 1
+  },
+  {
+    "seed": 20434,
+    "reward": -112.0,
+    "length": 112,
+    "success": 1
+  },
+  {
+    "seed": 20435,
+    "reward": -150.0,
+    "length": 150,
+    "success": 1
+  },
+  {
+    "seed": 20436,
+    "reward": -160.0,
+    "length": 160,
+    "success": 1
+  },
+  {
+    "seed": 20437,
+    "reward": -141.0,
+    "length": 141,
+    "success": 1
+  },
+  {
+    "seed": 20438,
+    "reward": -152.0,
+    "length": 152,
+    "success": 1
+  },
+  {
+    "seed": 20439,
+    "reward": -114.0,
+    "length": 114,
+    "success": 1
+  },
+  {
+    "seed": 20440,
+    "reward": -141.0,
+    "length": 141,
+    "success": 1
+  },
+  {
+    "seed": 20441,
+    "reward": -112.0,
+    "length": 112,
+    "success": 1
+  },
+  {
+    "seed": 20442,
+    "reward": -139.0,
+    "length": 139,
+    "success": 1
+  },
+  {
+    "seed": 20443,
+    "reward": -139.0,
+    "length": 139,
+    "success": 1
+  },
+  {
+    "seed": 20444,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20445,
+    "reward": -141.0,
+    "length": 141,
+    "success": 1
+  },
+  {
+    "seed": 20446,
+    "reward": -146.0,
+    "length": 146,
+    "success": 1
+  },
+  {
+    "seed": 20447,
+    "reward": -114.0,
+    "length": 114,
+    "success": 1
+  },
+  {
+    "seed": 20448,
+    "reward": -112.0,
+    "length": 112,
+    "success": 1
+  },
+  {
+    "seed": 20449,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20450,
+    "reward": -114.0,
+    "length": 114,
+    "success": 1
+  },
+  {
+    "seed": 20451,
+    "reward": -142.0,
+    "length": 142,
+    "success": 1
+  },
+  {
+    "seed": 20452,
+    "reward": -159.0,
+    "length": 159,
+    "success": 1
+  },
+  {
+    "seed": 20453,
+    "reward": -152.0,
+    "length": 152,
+    "success": 1
+  },
+  {
+    "seed": 20454,
+    "reward": -140.0,
+    "length": 140,
+    "success": 1
+  },
+  {
+    "seed": 20455,
+    "reward": -142.0,
+    "length": 142,
+    "success": 1
+  },
+  {
+    "seed": 20456,
+    "reward": -142.0,
+    "length": 142,
+    "success": 1
+  },
+  {
+    "seed": 20457,
+    "reward": -139.0,
+    "length": 139,
+    "success": 1
+  },
+  {
+    "seed": 20458,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20459,
+    "reward": -153.0,
+    "length": 153,
+    "success": 1
+  },
+  {
+    "seed": 20460,
+    "reward": -139.0,
+    "length": 139,
+    "success": 1
+  },
+  {
+    "seed": 20461,
+    "reward": -139.0,
+    "length": 139,
+    "success": 1
+  },
+  {
+    "seed": 20462,
+    "reward": -142.0,
+    "length": 142,
+    "success": 1
+  },
+  {
+    "seed": 20463,
+    "reward": -114.0,
+    "length": 114,
+    "success": 1
+  },
+  {
+    "seed": 20464,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20465,
+    "reward": -139.0,
+    "length": 139,
+    "success": 1
+  },
+  {
+    "seed": 20466,
+    "reward": -114.0,
+    "length": 114,
+    "success": 1
+  },
+  {
+    "seed": 20467,
+    "reward": -139.0,
+    "length": 139,
+    "success": 1
+  },
+  {
+    "seed": 20468,
+    "reward": -114.0,
+    "length": 114,
+    "success": 1
+  },
+  {
+    "seed": 20469,
+    "reward": -159.0,
+    "length": 159,
+    "success": 1
+  },
+  {
+    "seed": 20470,
+    "reward": -114.0,
+    "length": 114,
+    "success": 1
+  },
+  {
+    "seed": 20471,
+    "reward": -142.0,
+    "length": 142,
+    "success": 1
+  },
+  {
+    "seed": 20472,
+    "reward": -112.0,
+    "length": 112,
+    "success": 1
+  },
+  {
+    "seed": 20473,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20474,
+    "reward": -112.0,
+    "length": 112,
+    "success": 1
+  },
+  {
+    "seed": 20475,
+    "reward": -146.0,
+    "length": 146,
+    "success": 1
+  },
+  {
+    "seed": 20476,
+    "reward": -112.0,
+    "length": 112,
+    "success": 1
+  },
+  {
+    "seed": 20477,
+    "reward": -139.0,
+    "length": 139,
+    "success": 1
+  },
+  {
+    "seed": 20478,
+    "reward": -139.0,
+    "length": 139,
+    "success": 1
+  },
+  {
+    "seed": 20479,
+    "reward": -114.0,
+    "length": 114,
+    "success": 1
+  },
+  {
+    "seed": 20480,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20481,
+    "reward": -112.0,
+    "length": 112,
+    "success": 1
+  },
+  {
+    "seed": 20482,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20483,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20484,
+    "reward": -159.0,
+    "length": 159,
+    "success": 1
+  },
+  {
+    "seed": 20485,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20486,
+    "reward": -141.0,
+    "length": 141,
+    "success": 1
+  },
+  {
+    "seed": 20487,
+    "reward": -141.0,
+    "length": 141,
+    "success": 1
+  },
+  {
+    "seed": 20488,
+    "reward": -139.0,
+    "length": 139,
+    "success": 1
+  },
+  {
+    "seed": 20489,
+    "reward": -141.0,
+    "length": 141,
+    "success": 1
+  },
+  {
+    "seed": 20490,
+    "reward": -152.0,
+    "length": 152,
+    "success": 1
+  },
+  {
+    "seed": 20491,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20492,
+    "reward": -114.0,
+    "length": 114,
+    "success": 1
+  },
+  {
+    "seed": 20493,
+    "reward": -157.0,
+    "length": 157,
+    "success": 1
+  },
+  {
+    "seed": 20494,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20495,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20496,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20497,
+    "reward": -112.0,
+    "length": 112,
+    "success": 1
+  },
+  {
+    "seed": 20498,
+    "reward": -113.0,
+    "length": 113,
+    "success": 1
+  },
+  {
+    "seed": 20499,
+    "reward": -142.0,
+    "length": 142,
+    "success": 1
+  }
+]

@@ -1,0 +1,42 @@
+{
+  "criterion": "mean best-checkpoint validation success rate, then mean validation reward",
+  "candidates": [
+    {
+      "name": "bins20_lr0.10",
+      "position_bins": 20,
+      "velocity_bins": 20,
+      "learning_rate": 0.1,
+      "validation_success_rate_mean": 1.0,
+      "validation_mean_reward_mean": -141.665,
+      "seeds": [
+        100,
+        101
+      ]
+    },
+    {
+      "name": "bins40_lr0.10",
+      "position_bins": 40,
+      "velocity_bins": 40,
+      "learning_rate": 0.1,
+      "validation_success_rate_mean": 1.0,
+      "validation_mean_reward_mean": -165.38,
+      "seeds": [
+        100,
+        101
+      ]
+    },
+    {
+      "name": "bins20_lr0.20",
+      "position_bins": 20,
+      "velocity_bins": 20,
+      "learning_rate": 0.2,
+      "validation_success_rate_mean": 1.0,
+      "validation_mean_reward_mean": -141.785,
+      "seeds": [
+        100,
+        101
+      ]
+    }
+  ],
+  "selected": "bins20_lr0.10"
+}

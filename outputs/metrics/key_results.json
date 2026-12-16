@@ -1,0 +1,291 @@
+{
+  "selection": {
+    "criterion": "mean best-checkpoint validation success rate, then mean validation reward",
+    "candidates": [
+      {
+        "name": "bins20_lr0.10",
+        "position_bins": 20,
+        "velocity_bins": 20,
+        "learning_rate": 0.1,
+        "validation_success_rate_mean": 1.0,
+        "validation_mean_reward_mean": -141.665,
+        "seeds": [
+          100,
+          101
+        ]
+      },
+      {
+        "name": "bins40_lr0.10",
+        "position_bins": 40,
+        "velocity_bins": 40,
+        "learning_rate": 0.1,
+        "validation_success_rate_mean": 1.0,
+        "validation_mean_reward_mean": -165.38,
+        "seeds": [
+          100,
+          101
+        ]
+      },
+      {
+        "name": "bins20_lr0.20",
+        "position_bins": 20,
+        "velocity_bins": 20,
+        "learning_rate": 0.2,
+        "validation_success_rate_mean": 1.0,
+        "validation_mean_reward_mean": -141.785,
+        "seeds": [
+          100,
+          101
+        ]
+      }
+    ],
+    "selected": "bins20_lr0.10"
+  },
+  "selected_config": "bins20_lr0.10",
+  "hyperparameters": {
+    "position_bins": 20,
+    "velocity_bins": 20,
+    "learning_rate": 0.1,
+    "discount_factor": 0.99,
+    "epsilon_start": 1.0,
+    "epsilon_end": 0.01,
+    "epsilon_decay_fraction": 0.5,
+    "q_init": 0.0,
+    "n_episodes": 10000,
+    "validation_interval": 500
+  },
+  "final_runs_validation": [
+    {
+      "seed": 0,
+      "best_validation_episode": 7500,
+      "best_validation_success_rate": 1.0,
+      "best_validation_mean_reward": -130.98,
+      "training_time_seconds": 40.31133770942688,
+      "total_env_steps": 1781815,
+      "best_model_path": "outputs/models/final/bins20_lr0.10_seed0_best.npz"
+    },
+    {
+      "seed": 1,
+      "best_validation_episode": 10000,
+      "best_validation_success_rate": 1.0,
+      "best_validation_mean_reward": -130.84,
+      "training_time_seconds": 40.747143268585205,
+      "total_env_steps": 1757050,
+      "best_model_path": "outputs/models/final/bins20_lr0.10_seed1_best.npz"
+    },
+    {
+      "seed": 2,
+      "best_validation_episode": 8000,
+      "best_validation_success_rate": 1.0,
+      "best_validation_mean_reward": -135.21,
+      "training_time_seconds": 43.268324851989746,
+      "total_env_steps": 1797539,
+      "best_model_path": "outputs/models/final/bins20_lr0.10_seed2_best.npz"
+    },
+    {
+      "seed": 3,
+      "best_validation_episode": 9500,
+      "best_validation_success_rate": 1.0,
+      "best_validation_mean_reward": -135.36,
+      "training_time_seconds": 44.204217195510864,
+      "total_env_steps": 1807419,
+      "best_model_path": "outputs/models/final/bins20_lr0.10_seed3_best.npz"
+    },
+    {
+      "seed": 4,
+      "best_validation_episode": 8000,
+      "best_validation_success_rate": 1.0,
+      "best_validation_mean_reward": -141.95,
+      "training_time_seconds": 39.70520758628845,
+      "total_env_steps": 1786384,
+      "best_model_path": "outputs/models/final/bins20_lr0.10_seed4_best.npz"
+    }
+  ],
+  "deployed_model": {
+    "seed": 1,
+    "source": "outputs/models/final/bins20_lr0.10_seed1_best.npz",
+    "path": "outputs/models/q_table_deployed.npz",
+    "chosen_by": "best validation score across final seeds (test set not used)"
+  },
+  "training_milestones": [
+    {
+      "seed": 0,
+      "first_successful_training_episode": 2758,
+      "first_episode_100ep_success_ge_0.9": 5192,
+      "first_validation_with_100pct_success": 4000,
+      "last_1000_training_success_rate": 0.987,
+      "last_1000_training_mean_reward": -135.779
+    },
+    {
+      "seed": 1,
+      "first_successful_training_episode": 2743,
+      "first_episode_100ep_success_ge_0.9": 4471,
+      "first_validation_with_100pct_success": 5000,
+      "last_1000_training_success_rate": 0.994,
+      "last_1000_training_mean_reward": -131.438
+    },
+    {
+      "seed": 2,
+      "first_successful_training_episode": 2780,
+      "first_episode_100ep_success_ge_0.9": 5076,
+      "first_validation_with_100pct_success": 4000,
+      "last_1000_training_success_rate": 0.906,
+      "last_1000_training_mean_reward": -161.691
+    },
+    {
+      "seed": 3,
+      "first_successful_training_episode": 2697,
+      "first_episode_100ep_success_ge_0.9": 4377,
+      "first_validation_with_100pct_success": 5500,
+      "last_1000_training_success_rate": 0.973,
+      "last_1000_training_mean_reward": -146.618
+    },
+    {
+      "seed": 4,
+      "first_successful_training_episode": 2764,
+      "first_episode_100ep_success_ge_0.9": 4588,
+      "first_validation_with_100pct_success": 5000,
+      "last_1000_training_success_rate": 0.958,
+      "last_1000_training_mean_reward": -154.421
+    }
+  ],
+  "mean_training_time_seconds": 41.64724612236023,
+  "mean_total_env_steps": 1786041.4,
+  "test": {
+    "n_episodes": 500,
+    "seeds": "20000..20499",
+    "q_learning_across_5_seeds": {
+      "success_rate": {
+        "mean": 1.0,
+        "std": 0.0
+      },
+      "mean_reward": {
+        "mean": -133.91760000000002,
+        "std": 4.578462868692944
+      },
+      "mean_length": {
+        "mean": 133.91760000000002,
+        "std": 4.578462868692944
+      }
+    },
+    "q_learning_per_seed": [
+      {
+        "training_seed": 0,
+        "success_rate": 1.0,
+        "mean_length": 128.82,
+        "min_length": 115.0,
+        "max_length": 149.0
+      },
+      {
+        "training_seed": 1,
+        "success_rate": 1.0,
+        "mean_length": 129.824,
+        "min_length": 112.0,
+        "max_length": 161.0
+      },
+      {
+        "training_seed": 2,
+        "success_rate": 1.0,
+        "mean_length": 134.722,
+        "min_length": 118.0,
+        "max_length": 159.0
+      },
+      {
+        "training_seed": 3,
+        "success_rate": 1.0,
+        "mean_length": 134.488,
+        "min_length": 115.0,
+        "max_length": 158.0
+      },
+      {
+        "training_seed": 4,
+        "success_rate": 1.0,
+        "mean_length": 141.734,
+        "min_length": 117.0,
+        "max_length": 155.0
+      }
+    ],
+    "policies": {
+      "q_learning_deployed": {
+        "success_rate": 1.0,
+        "mean_reward": -129.824,
+        "std_reward": 16.362916121523085,
+        "mean_length": 129.824,
+        "min_length": 112.0,
+        "max_length": 161.0,
+        "mean_arrival_velocity": 0.031663621846586464,
+        "max_arrival_velocity": 0.03332061320543289
+      },
+      "pytorch_distilled_policy": {
+        "success_rate": 1.0,
+        "mean_reward": -123.702,
+        "std_reward": 14.810172044915616,
+        "mean_length": 123.702,
+        "min_length": 109.0,
+        "max_length": 156.0,
+        "mean_arrival_velocity": 0.03864088013395667,
+        "max_arrival_velocity": 0.040632136166095734
+      },
+      "random": {
+        "success_rate": 0.0,
+        "mean_reward": -200.0,
+        "std_reward": 0.0,
+        "mean_length": 200.0,
+        "min_length": 200.0,
+        "max_length": 200.0
+      },
+      "always_right": {
+        "success_rate": 0.0,
+        "mean_reward": -200.0,
+        "std_reward": 0.0,
+        "mean_length": 200.0,
+        "min_length": 200.0,
+        "max_length": 200.0
+      },
+      "energy_pump_heuristic": {
+        "success_rate": 1.0,
+        "mean_reward": -119.432,
+        "std_reward": 3.620134804119868,
+        "mean_length": 119.432,
+        "min_length": 113.0,
+        "max_length": 125.0,
+        "mean_arrival_velocity": 0.04524012960493565,
+        "max_arrival_velocity": 0.04995707422494888
+      }
+    },
+    "inference_latency_microseconds": {
+      "q_table_lookup": 4.841160600005878,
+      "pytorch_torchscript_mlp": 24.222718999999415,
+      "note": "Python process, single CPU thread, batch size 1; hardware-dependent"
+    },
+    "pytorch_action_agreement_on_test_states": 0.9005730835592802,
+    "steps_saved_vs_random_deployed": 70.17599999999999
+  },
+  "pytorch_policy": {
+    "architecture": "2 -> 32 -> 32 -> 3 (ReLU), inputs scaled to [-1, 1]",
+    "n_parameters": 1251,
+    "q_table_entries": 1200,
+    "dataset_states": 53110,
+    "train_states": 42624,
+    "holdout_states": 10486,
+    "final_train_accuracy": 0.881780207157135,
+    "final_holdout_accuracy": 0.8773602843284607,
+    "validation_summary": {
+      "n_episodes": 100,
+      "success_rate": 1.0,
+      "mean_reward": -123.26,
+      "std_reward": 15.156266030919356,
+      "mean_length": 123.26,
+      "mean_length_successful": 123.26,
+      "min_length": 109.0,
+      "max_length": 156.0,
+      "mean_arrival_velocity": 0.03864401116967201,
+      "max_arrival_velocity": 0.04037873074412346
+    },
+    "torch_version": "2.15.0+cu132"
+  },
+  "deployed_q_table_visited_cells": {
+    "visited": 298,
+    "total": 400
+  }
+}

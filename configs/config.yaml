@@ -1,0 +1,51 @@
+# Configuration for the MountainCar autonomous energy control project.
+# Every experiment in outputs/ was produced from this file.
+
+experiment:
+  name: tabular_q_learning_mountaincar
+  env_id: MountainCar-v0
+  max_episode_steps: 200        # Gymnasium default time limit
+
+# Seed protocol (disjoint ranges -> no leakage between selection and testing)
+seeds:
+  selection_training_seeds: [100, 101]        # used only for hyperparameter selection runs
+  final_training_seeds: [0, 1, 2, 3, 4]       # independent training runs of the chosen config
+  validation_seed_start: 10000                # start states used for checkpoint/model selection
+  n_validation_episodes: 100
+  test_seed_start: 20000                      # held-out start states, used once at the end
+  n_test_episodes: 500
+  distillation_seed_start: 30000              # start states used to build the PyTorch dataset
+
+# Default (selected) configuration
+discretization:
+  position_bins: 20
+  velocity_bins: 20
+
+agent:
+  learning_rate: 0.1           # alpha
+  discount_factor: 0.99        # gamma
+  epsilon_start: 1.0
+  epsilon_end: 0.01
+  epsilon_decay_fraction: 0.5  # linear decay over the first 50% of episodes
+  q_init: 0.0                  # all rewards are <= 0, so 0 is an optimistic initialisation
+
+training:
+  n_episodes: 10000
+  validation_interval: 500     # greedy validation every N training episodes
+
+# Small, deliberate hyperparameter selection (validation seeds only)
+selection:
+  candidates:
+    - {name: bins20_lr0.10, position_bins: 20, velocity_bins: 20, learning_rate: 0.10}
+    - {name: bins40_lr0.10, position_bins: 40, velocity_bins: 40, learning_rate: 0.10}
+    - {name: bins20_lr0.20, position_bins: 20, velocity_bins: 20, learning_rate: 0.20}
+
+# Minimal PyTorch component: compact neural policy distilled from the Q-table
+policy_network:
+  hidden_sizes: [32, 32]
+  n_rollout_episodes: 300
+  rollout_epsilon: 0.2         # perturbed rollouts widen state coverage; labels stay greedy
+  epochs: 400
+  batch_size: 512
+  learning_rate: 0.003
+  torch_seed: 0

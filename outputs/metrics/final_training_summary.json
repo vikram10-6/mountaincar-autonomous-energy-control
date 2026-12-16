@@ -1,0 +1,72 @@
+{
+  "selected_config": "bins20_lr0.10",
+  "discretization": {
+    "position_bins": 20,
+    "velocity_bins": 20
+  },
+  "agent": {
+    "learning_rate": 0.1,
+    "discount_factor": 0.99,
+    "epsilon_start": 1.0,
+    "epsilon_end": 0.01,
+    "epsilon_decay_fraction": 0.5,
+    "q_init": 0.0
+  },
+  "training": {
+    "n_episodes": 10000,
+    "validation_interval": 500
+  },
+  "runs": [
+    {
+      "seed": 0,
+      "best_validation_episode": 7500,
+      "best_validation_success_rate": 1.0,
+      "best_validation_mean_reward": -130.98,
+      "training_time_seconds": 40.31133770942688,
+      "total_env_steps": 1781815,
+      "best_model_path": "outputs/models/final/bins20_lr0.10_seed0_best.npz"
+    },
+    {
+      "seed": 1,
+      "best_validation_episode": 10000,
+      "best_validation_success_rate": 1.0,
+      "best_validation_mean_reward": -130.84,
+      "training_time_seconds": 40.747143268585205,
+      "total_env_steps": 1757050,
+      "best_model_path": "outputs/models/final/bins20_lr0.10_seed1_best.npz"
+    },
+    {
+      "seed": 2,
+      "best_validation_episode": 8000,
+      "best_validation_success_rate": 1.0,
+      "best_validation_mean_reward": -135.21,
+      "training_time_seconds": 43.268324851989746,
+      "total_env_steps": 1797539,
+      "best_model_path": "outputs/models/final/bins20_lr0.10_seed2_best.npz"
+    },
+    {
+      "seed": 3,
+      "best_validation_episode": 9500,
+      "best_validation_success_rate": 1.0,
+      "best_validation_mean_reward": -135.36,
+      "training_time_seconds": 44.204217195510864,
+      "total_env_steps": 1807419,
+      "best_model_path": "outputs/models/final/bins20_lr0.10_seed3_best.npz"
+    },
+    {
+      "seed": 4,
+      "best_validation_episode": 8000,
+      "best_validation_success_rate": 1.0,
+      "best_validation_mean_reward": -141.95,
+      "training_time_seconds": 39.70520758628845,
+      "total_env_steps": 1786384,
+      "best_model_path": "outputs/models/final/bins20_lr0.10_seed4_best.npz"
+    }
+  ],
+  "deployed_model": {
+    "seed": 1,
+    "source": "outputs/models/final/bins20_lr0.10_seed1_best.npz",
+    "path": "outputs/models/q_table_deployed.npz",
+    "chosen_by": "best validation score across final seeds (test set not used)"
+  }
+}
