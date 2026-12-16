@@ -42,7 +42,7 @@ The reward is the important part: minus one for every step, and nothing else. I 
 
 ### Slide 4 — Algorithm and methodology (1:15)
 
-Following the assignment's advice to keep the model simple, I used tabular Q-learning. The continuous state is cut into a 20 by 20 grid, so the table has 1,200 values: for every cell and action, how good it is in the long run.
+The continuous state is cut into a 20 by 20 grid, so the table has 1,200 values: for every cell and action, how good it is in the long run.
 Three settings control learning. Exploration is epsilon-greedy: epsilon starts at 1, fully random, and decays to 0.01 over the first half of training. The table starts at zero, which is optimistic because every real return is negative, so untried actions look attractive. The learning rate alpha is 0.1, and the discount factor gamma is 0.99, an effective horizon of about 100 steps, long enough to value a distant goal.
 On the right is the methodology. Separate seed ranges work like data splits: training seeds, 100 validation start states for every decision, and 500 test start states used only once, at the end.
 And PyTorch: the Q-learning itself is NumPy, and I do not claim otherwise. PyTorch has one clear job: distilling the learned table into a small neural network for edge deployment.
